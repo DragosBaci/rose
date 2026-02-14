@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+:root {
+  font-family: 'Playfair Display', serif;
+  background-color: #0f0202;
+  color: #fff;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  height: 100vh;
+  width: 100vw;
+  background: radial-gradient(circle at center, #2a0505 0%, #0a0101 100%);
+}
+
+/* Custom Font Utilities if Tailwind doesn't pick them up automatically */
+.font-cursive {
+  font-family: 'Great Vibes', cursive;
+}
+
+.font-serif {
+  font-family: 'Playfair Display', serif;
+}
